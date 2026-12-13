@@ -1,0 +1,33 @@
+comp: Legion Cup - LR1 - H
+id: legioncup-lr1-h
+date: 25/07/26 19:00
+type: duel
+maps:
+  - "[LC] Once a Day"
+  - "[LC] Tulostoma"
+  - "[LC] Kosciuszko"
+  - "[LC] High Country"
+results:
+  - name: Canyon Champs
+    score: 3
+    maps:
+      - 11
+      - 11
+      - 7
+      - 10
+    members:
+      - hollist.
+      - MrMrDUCK
+      - Trunk_TM
+  - name: Wolfgang
+    score: 1
+    maps:
+      - 5
+      - 6
+      - 12
+      - 6
+    members:
+      - Shweebag1
+      - Bread._
+      - mystral_
+      - fitty1182

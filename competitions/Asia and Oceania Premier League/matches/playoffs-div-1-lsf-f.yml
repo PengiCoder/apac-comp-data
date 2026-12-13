@@ -1,0 +1,31 @@
+comp: Asia and Oceania Premier League Division 1 - Playoffs LSF - F
+id: aopl2024-playoffs-div-1-lsf-f
+date: 31/03/24 17:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Two Red Devils
+    score: 4
+    maps:
+      - 10
+      - 8
+      - 10
+      - 9
+      - 10
+      - 11
+    members:
+      - KR_min2002
+      - ChungTM
+      - SuperalNC
+  - name: Steak and Cheese
+    score: 2
+    maps:
+      - 8
+      - 10
+      - 7
+      - 12
+      - 2
+      - 8
+    members:
+      - PlanetaryGoose
+      - Svdeismyname

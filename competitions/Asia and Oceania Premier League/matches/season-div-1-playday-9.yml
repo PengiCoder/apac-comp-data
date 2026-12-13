@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 9: Two Red Devils vs Restless White'
+id: aopl2024-season-div-1-playday-9
+date: 24/03/24 19:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Two Red Devils
+    score: 3
+    maps:
+      - 12
+      - 10
+      - 11
+    members:
+      - KR_min2002
+      - ChungTM
+      - SuperalNC
+  - name: Restless White
+    score: 0
+    maps:
+      - 4
+      - 4
+      - 5
+    members:
+      - CarelessCobra
+      - Kelvawesome2070
+      - HugeDanny67

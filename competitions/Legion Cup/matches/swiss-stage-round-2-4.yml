@@ -1,0 +1,32 @@
+comp: 'Legion Cup - Swiss Stage Round 2: The Squeakers (And hardware) vs ALT-CAR HATERS'
+id: legioncup-swiss-stage-round-2-4
+date: 11/07/26 19:00
+type: duel
+maps:
+  - "[LC] FLIPPY BIN"
+  - "[LC] Expedited"
+  - "[LC] Kosciuszko"
+  - "[LC] High Country"
+results:
+  - name: The Squeakers (And hardware)
+    score: 3
+    maps:
+      - 9
+      - 11
+      - 10
+      - 10
+    members:
+      - gohardware
+      - Popsamnow
+      - jordy_0510
+  - name: ALT-CAR HATERS
+    score: 1
+    maps:
+      - 10
+      - 3
+      - 3
+      - 6
+    members:
+      - junesalad
+      - Rhino_TM
+      - Ye5Daddy

@@ -1,0 +1,32 @@
+comp: 'Legion Cup - Swiss Stage Round 1: TM SEA vs The Squeakers (And hardware)'
+id: legioncup-swiss-stage-round-1-6
+date: 11/07/26 18:00
+type: duel
+maps:
+  - "[LC] Cross Roads"
+  - "[LC] Tulostoma"
+  - "[LC] Kosciuszko"
+  - "[LC] Windmill Village"
+results:
+  - name: TM SEA
+    score: 1
+    maps:
+      - 4
+      - 11
+      - 6
+      - 4
+    members:
+      - NebulaeNyx
+      - LlamaBeans_
+  - name: The Squeakers (And hardware)
+    score: 3
+    maps:
+      - 11
+      - 7
+      - 10
+      - 10
+    members:
+      - gohardware
+      - ShoaibXD
+      - Popsamnow
+      - jordy_0510

@@ -1,0 +1,29 @@
+comp: 'Legion Cup - Swiss Stage Round 2: Lara Racing Club vs Overachievers'
+id: legioncup-swiss-stage-round-2
+date: 11/07/26 19:00
+type: duel
+maps:
+  - "[LC] Once a Day"
+  - "[LC] Kosciuszko"
+  - "[LC] Tulostoma"
+results:
+  - name: Lara Racing Club
+    score: 0
+    maps:
+      - 0
+      - 3
+      - 3
+    members:
+      - DocWilbert
+      - meowloa
+      - gGarfiled
+  - name: Overachievers
+    score: 3
+    maps:
+      - 12
+      - 10
+      - 11
+    members:
+      - XRedKirbyX
+      - TONE._
+      - DK37

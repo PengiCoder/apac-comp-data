@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 5: Synchro vs ZacKers'
+id: aopl2024-season-div-2-playday-5-2
+date: 23/03/24 19:15
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Synchro
+    score: 3
+    maps:
+      - 10
+      - 3
+      - 12
+      - 12
+    members:
+      - CRAZYBUSDRIVER9
+      - SKORPID_TM
+  - name: ZacKers
+    score: 1
+    maps:
+      - 1
+      - 10
+      - 11
+      - 7
+    members:
+      - zack2301
+      - gov.l

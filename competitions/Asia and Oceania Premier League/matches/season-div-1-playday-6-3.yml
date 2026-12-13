@@ -1,0 +1,25 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 6: Steak and Cheese vs Baked not Fried'
+id: aopl2024-season-div-1-playday-6-3
+date: 23/03/24 19:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Steak and Cheese
+    score: 3
+    maps:
+      - 12
+      - 10
+      - 10
+    members:
+      - PlanetaryGoose
+      - Svdeismyname
+  - name: Baked not Fried
+    score: 0
+    maps:
+      - 4
+      - 9
+      - 6
+    members:
+      - SaboJr..
+      - Swamihameha
+      - Dmliel

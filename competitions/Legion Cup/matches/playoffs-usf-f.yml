@@ -1,0 +1,36 @@
+comp: Legion Cup - Playoffs USF - F
+id: legioncup-playoffs-usf-f
+date: 25/07/26 19:00
+type: duel
+maps:
+  - "[LC] Tulostoma"
+  - "[LC] Once a Day"
+  - "[LC] High Country"
+  - "[LC] Kosciuszko"
+  - "[LC] Cross Roads"
+results:
+  - name: Overachievers
+    score: 3
+    maps:
+      - 7
+      - 10
+      - 11
+      - 0
+      - 11
+    members:
+      - XRedKirbyX
+      - TONE._
+      - DK37
+  - name: Serphal's Sugar Daddies
+    score: 2
+    maps:
+      - 10
+      - 8
+      - 9
+      - 12
+      - 8
+    members:
+      - Serphal
+      - its_numpty
+      - Buszn
+      - rat-of-the-year

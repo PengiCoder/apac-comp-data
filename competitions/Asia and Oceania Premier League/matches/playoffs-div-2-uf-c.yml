@@ -1,0 +1,27 @@
+comp: Asia and Oceania Premier League Division 2 - Playoffs UF - C
+id: aopl2024-playoffs-div-2-uf-c
+date: 24/03/24 18:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Synchro
+    score: 1
+    maps:
+      - 10
+      - 2
+      - 3
+      - 5
+    members:
+      - CRAZYBUSDRIVER9
+      - SKORPID_TM
+  - name: DXA LeFish
+    score: 3
+    maps:
+      - 8
+      - 12
+      - 11
+      - 12
+    members:
+      - PixelsTM
+      - Kim1TM
+      - Zzhou04

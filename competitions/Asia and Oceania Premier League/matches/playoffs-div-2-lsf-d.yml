@@ -1,0 +1,24 @@
+comp: Asia and Oceania Premier League Division 2 - Playoffs LSF - D
+id: aopl2024-playoffs-div-2-lsf-d
+date: 24/03/24 18:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: ZacKers
+    score: 3
+    maps:
+      - 11
+      - 10
+      - 12
+    members:
+      - zack2301
+      - gov.l
+  - name: Fries
+    score: 0
+    maps:
+      - 5
+      - 3
+      - 3
+    members:
+      - hollist.
+      - lachytm.

@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 8: Trident Storm vs EQNX'
+id: aopl2024-season-div-1-playday-8-4
+date: 24/03/24 18:45
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Trident_. Storm
+    score: 0
+    maps:
+      - 0
+      - 5
+      - 0
+    members:
+      - Noimad
+      - ComplexTM
+      - silk.TM
+  - name: EQNX
+    score: 3
+    maps:
+      - 12
+      - 10
+      - 12
+    members:
+      - HyggeBis
+      - Etowoly
+      - Hbomb..

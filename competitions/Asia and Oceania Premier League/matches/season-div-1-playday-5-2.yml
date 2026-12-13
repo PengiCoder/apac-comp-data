@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 5: Trident Storm vs Restless White'
+id: aopl2024-season-div-1-playday-5-2
+date: 23/03/24 18:45
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Trident_. Storm
+    score: 0
+    maps:
+      - 9
+      - 4
+      - 2
+    members:
+      - Noimad
+      - ComplexTM
+      - silk.TM
+  - name: Restless White
+    score: 3
+    maps:
+      - 11
+      - 12
+      - 10
+    members:
+      - CarelessCobra
+      - Kelvawesome2070
+      - HugeDanny67

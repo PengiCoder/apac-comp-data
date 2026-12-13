@@ -1,0 +1,29 @@
+comp: Legion Cup - Playoffs UQF - C
+id: legioncup-playoffs-uqf-c
+date: 25/07/26 18:00
+type: duel
+maps:
+  - "[LC] Labyrinthitis"
+  - "[LC] High Country"
+  - "[LC] Once a Day"
+results:
+  - name: Overachievers
+    score: 3
+    maps:
+      - 12
+      - 12
+      - 12
+    members:
+      - XRedKirbyX
+      - TONE._
+      - DK37
+  - name: TM SEA
+    score: 0
+    maps:
+      - 2
+      - 0
+      - 0
+    members:
+      - NebulaeNyx
+      - remkay_
+      - LlamaBeans_

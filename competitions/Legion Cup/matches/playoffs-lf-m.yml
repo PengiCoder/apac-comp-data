@@ -1,0 +1,37 @@
+comp: Legion Cup - Playoffs LF - M
+id: legioncup-playoffs-lf-m
+date: 01/08/26 19:00
+type: duel
+maps:
+  - "[LC] Tulostoma"
+  - "[LC] Once a Day"
+  - "[LC] High Country"
+  - "[LC] Kosciuszko"
+  - "[LC] Cross Roads"
+results:
+  - name: Overachievers
+    score: 3
+    maps:
+      - 12
+      - 6
+      - 10
+      - 9
+      - 10
+    members:
+      - XRedKirbyX
+      - TONE._
+      - DK37
+      - Shade.___
+  - name: Serphal's Sugar Daddies
+    score: 2
+    maps:
+      - 4
+      - 11
+      - 5
+      - 10
+      - 8
+    members:
+      - Serphal
+      - its_numpty
+      - Buszn
+      - rat-of-the-year

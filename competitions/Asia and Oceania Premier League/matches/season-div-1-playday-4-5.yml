@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 4: Baked not Fried vs EQNX'
+id: aopl2024-season-div-1-playday-4-5
+date: 23/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Baked not Fried
+    score: 0
+    maps:
+      - 10
+      - 4
+      - 4
+    members:
+      - SaboJr..
+      - Swamihameha
+      - Dmliel
+  - name: EQNX
+    score: 3
+    maps:
+      - 13
+      - 10
+      - 10
+    members:
+      - HyggeBis
+      - Etowoly
+      - Hbomb..

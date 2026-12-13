@@ -1,0 +1,33 @@
+comp: 'Legion Cup - Swiss Stage Round 3: Deep Dihs vs Canyon Champs'
+id: legioncup-swiss-stage-round-3-5
+date: 18/07/26 18:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Labyrinthitis"
+  - "[LC] Once a Day"
+  - "[LC] High Country"
+results:
+  - name: Deep Dihs
+    score: 1
+    maps:
+      - 3
+      - 10
+      - 8
+      - 4
+    members:
+      - Drafti
+      - YesVery17
+      - swivii
+  - name: Canyon Champs
+    score: 3
+    maps:
+      - 11
+      - 9
+      - 10
+      - 10
+    members:
+      - hollist.
+      - MrMrDUCK
+      - Trunk_TM
+      - PookiSportal

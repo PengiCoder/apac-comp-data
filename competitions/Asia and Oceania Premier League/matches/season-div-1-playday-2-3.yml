@@ -1,0 +1,29 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 2: Steak and Cheese vs Two Red Devils'
+id: aopl2024-season-div-1-playday-2-3
+date: 17/03/24 18:45
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Steak and Cheese
+    score: 2
+    maps:
+      - 12
+      - 3
+      - 12
+      - 4
+      - 5
+    members:
+      - PlanetaryGoose
+      - Svdeismyname
+  - name: Two Red Devils
+    score: 3
+    maps:
+      - 6
+      - 12
+      - 5
+      - 10
+      - 11
+    members:
+      - KR_min2002
+      - ChungTM
+      - SuperalNC

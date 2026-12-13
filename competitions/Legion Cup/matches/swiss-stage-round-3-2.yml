@@ -1,0 +1,30 @@
+comp: 'Legion Cup - Swiss Stage Round 3: Serphal''s Sugar Daddies vs The Squeakers (And hardware)'
+id: legioncup-swiss-stage-round-3-2
+date: 18/07/26 18:00
+type: duel
+maps:
+  - "[LC] Once a Day"
+  - "[LC] Windmill Village"
+  - "[LC] Tulostoma"
+results:
+  - name: Serphal's Sugar Daddies
+    score: 3
+    maps:
+      - 12
+      - 12
+      - 10
+    members:
+      - Serphal
+      - its_numpty
+      - Buszn
+      - rat-of-the-year
+  - name: The Squeakers (And hardware)
+    score: 0
+    maps:
+      - 0
+      - 2
+      - 1
+    members:
+      - gohardware
+      - Popsamnow
+      - jordy_0510

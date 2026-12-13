@@ -1,0 +1,28 @@
+comp: 'Legion Cup - Swiss Stage Round 5: TM SEA vs ALT-CAR HATERS'
+id: legioncup-swiss-stage-round-5-6
+date: 18/07/26 20:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Once a Day"
+  - "[LC] Labyrinthitis"
+results:
+  - name: TM SEA
+    score: 3
+    maps:
+      - 12
+      - 11
+      - 11
+    members:
+      - remkay_
+      - LlamaBeans_
+  - name: ALT-CAR HATERS
+    score: 0
+    maps:
+      - 3
+      - 3
+      - 1
+    members:
+      - junesalad
+      - Rhino_TM
+      - Ye5Daddy

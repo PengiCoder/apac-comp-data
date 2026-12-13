@@ -1,0 +1,28 @@
+comp: Legion Cup - Playoffs USF - E
+id: legioncup-playoffs-usf-e
+date: 25/07/26 19:00
+type: duel
+maps:
+  - "[LC] Tulostoma"
+  - "[LC] High Country"
+  - "[LC] Once a Day"
+results:
+  - name: Shark783
+    score: 3
+    maps:
+      - 12
+      - 11
+      - 12
+    members:
+      - noname8886
+      - oieya
+  - name: Goon Bag
+    score: 0
+    maps:
+      - 5
+      - 6
+      - 5
+    members:
+      - PizzaRole-_-
+      - DeadlyTM.
+      - boonie95_

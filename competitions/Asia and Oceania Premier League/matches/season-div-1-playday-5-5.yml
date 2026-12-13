@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 5: Restless Black vs Baked not Fried'
+id: aopl2024-season-div-1-playday-5-5
+date: 23/03/24 18:45
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Restless Black
+    score: 3
+    maps:
+      - 10
+      - 11
+      - 11
+    members:
+      - WinkyFace-
+      - Redbolt_
+      - Moonub
+  - name: Baked not Fried
+    score: 0
+    maps:
+      - 3
+      - 7
+      - 5
+    members:
+      - SaboJr..
+      - Swamihameha
+      - Dmliel

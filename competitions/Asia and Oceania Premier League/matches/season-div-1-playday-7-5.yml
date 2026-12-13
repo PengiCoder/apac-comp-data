@@ -1,0 +1,30 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 7: Restless White vs Baked not Fried'
+id: aopl2024-season-div-1-playday-7-5
+date: 24/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Restless White
+    score: 3
+    maps:
+      - 12
+      - 7
+      - 12
+      - 12
+      - 11
+    members:
+      - CarelessCobra
+      - Kelvawesome2070
+      - HugeDanny67
+  - name: Baked not Fried
+    score: 2
+    maps:
+      - 13
+      - 10
+      - 5
+      - 4
+      - 9
+    members:
+      - SaboJr..
+      - Swamihameha
+      - Dmliel

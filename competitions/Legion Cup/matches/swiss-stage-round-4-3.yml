@@ -1,0 +1,37 @@
+comp: 'Legion Cup - Swiss Stage Round 4: Lara Racing Club vs Canyon Champs'
+id: legioncup-swiss-stage-round-4-3
+date: 18/07/26 19:00
+type: duel
+maps:
+  - "[LC] Cross Roads"
+  - "[LC] High Country"
+  - "[LC] Tulostoma"
+  - "[LC] Labyrinthitis"
+  - "[LC] Once a Day"
+results:
+  - name: Lara Racing Club
+    score: 2
+    maps:
+      - 12
+      - 5
+      - 11
+      - 1
+      - 1
+    members:
+      - DocWilbert
+      - Gigglehut
+      - meowloa
+      - gGarfiled
+  - name: Canyon Champs
+    score: 3
+    maps:
+      - 4
+      - 12
+      - 7
+      - 11
+      - 11
+    members:
+      - hollist.
+      - MrMrDUCK
+      - Trunk_TM
+      - PookiSportal

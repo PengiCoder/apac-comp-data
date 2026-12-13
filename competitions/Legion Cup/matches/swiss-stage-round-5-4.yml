@@ -1,0 +1,34 @@
+comp: 'Legion Cup - Swiss Stage Round 5: Lara Racing Club vs Goon Bag'
+id: legioncup-swiss-stage-round-5-4
+date: 18/07/26 20:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Tulostoma"
+  - "[LC] Cross Roads"
+  - "[LC] High Country"
+results:
+  - name: Lara Racing Club
+    score: 1
+    maps:
+      - 1
+      - 7
+      - 10
+      - 4
+    members:
+      - DocWilbert
+      - Gigglehut
+      - meowloa
+      - gGarfiled
+  - name: Goon Bag
+    score: 3
+    maps:
+      - 11
+      - 10
+      - 8
+      - 10
+    members:
+      - PizzaRole-_-
+      - DeadlyTM.
+      - boonie95_
+      - Itz.TOG_

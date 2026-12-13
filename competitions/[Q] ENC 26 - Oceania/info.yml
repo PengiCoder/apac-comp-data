@@ -1,0 +1,9 @@
+# Shared settings for every competition file in this folder.
+# (An info.yml works like a template.yml: see docs/competition-format.md.)
+# A file that sets one of these itself keeps its own value.
+
+comp-logo: "public/logos/comp/esports-nations-cup-lightmode.png"
+logo-source: "https://liquipedia.net/commons/images/7/76/Esports_Nations_Cup_lightmode.png"
+description: Qualifiers for Oceania into ENC.
+type: solo
+liquipedia: "https://liquipedia.net/trackmania/Esports_Nations_Cup/2026/Online_Qualifiers/Oceania"

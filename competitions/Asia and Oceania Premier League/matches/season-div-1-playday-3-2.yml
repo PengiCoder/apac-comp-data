@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 3: Antic Esports vs Trident Storm'
+id: aopl2024-season-div-1-playday-3-2
+date: 17/03/24 19:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Antic Esports
+    score: 3
+    maps:
+      - 11
+      - 10
+      - 10
+    members:
+      - Spark.__.
+      - kangpasangpipa
+      - Ainol13
+  - name: Trident_. Storm
+    score: 0
+    maps:
+      - 1
+      - 2
+      - 2
+    members:
+      - Noimad
+      - ComplexTM
+      - silk.TM

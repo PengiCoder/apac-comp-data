@@ -1,0 +1,29 @@
+comp: 'Legion Cup - Swiss Stage Round 4: TM SEA vs Lagooners'
+id: legioncup-swiss-stage-round-4-7
+date: 18/07/26 19:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Labyrinthitis"
+  - "[LC] Cross Roads"
+results:
+  - name: TM SEA
+    score: 3
+    maps:
+      - 11
+      - 10
+      - 10
+    members:
+      - NebulaeNyx
+      - remkay_
+      - LlamaBeans_
+  - name: Lagooners
+    score: 0
+    maps:
+      - 1
+      - 4
+      - 5
+    members:
+      - Luminance69
+      - Draze222
+      - Senyksia

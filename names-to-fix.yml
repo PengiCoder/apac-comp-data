@@ -1,0 +1,19 @@
+# Player names in competitions/ that Trackmania does not know.
+#
+# pnpm validate writes this list and exits non-zero while it has entries.
+#
+# - "name" is how a competition file writes the name: leave it alone.
+# - Put the right Trackmania display name in "correct" (null until you do): the next
+#   run writes it into the competition files and the team rosters.
+# - The comment says how many results use it and one file it appears in.
+# - A name that resolves again drops off the list on the next run.
+
+names:
+  - name: "Elementxd"
+    correct: null # 1 result, e.g. Asia and Oceania Trackmania Seasonal/2021-summer.yml
+  - name: "IndestructAxe"
+    correct: null # 1 result, e.g. Asia and Oceania Trackmania Championship/2022-fall.yml
+  - name: "RobberFox"
+    correct: null # 1 result, e.g. Asia and Oceania Trackmania Seasonal/2021-summer.yml
+  - name: "Toph"
+    correct: null # 1 result, e.g. Asia and Oceania Trackmania Seasonal/2021-summer.yml

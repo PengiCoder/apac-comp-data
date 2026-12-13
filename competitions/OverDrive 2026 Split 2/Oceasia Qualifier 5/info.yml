@@ -1,0 +1,6 @@
+# Shared settings for every competition file in this folder.
+# (An info.yml works like a template.yml: see docs/competition-format.md.)
+# A file that sets one of these itself keeps its own value.
+
+source: "https://ecircuitmania.com/tournaments/OD26S2Apac5"
+liquipedia: "https://liquipedia.net/trackmania/OverDrive/2026/Split_2/Continentals/APAC"

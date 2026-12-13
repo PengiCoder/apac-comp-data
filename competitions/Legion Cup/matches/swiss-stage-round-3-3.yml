@@ -1,0 +1,26 @@
+comp: 'Legion Cup - Swiss Stage Round 3: fcardinglesucketdie vs Goon Bag'
+id: legioncup-swiss-stage-round-3-3
+date: 18/07/26 18:00
+type: duel
+results:
+  - name: fcardinglesucketdie
+    score: 0
+    maps:
+      - 4
+      - 3
+      - 7
+    members:
+      - PRINGLES_947
+      - Mr.Snowdie
+      - BucketTm
+      - fcardenas
+  - name: Goon Bag
+    score: 3
+    maps:
+      - 9
+      - 11
+      - 10
+    members:
+      - PizzaRole-_-
+      - boonie95_
+      - Itz.TOG_

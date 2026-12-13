@@ -1,0 +1,90 @@
+comp: "TFH 24h #5"
+id: tfh-24h-5
+start-date: 14/11/26
+end-date: 15/11/26
+source: https://trackmaniaforhours.com/event/24h/race/5
+# The AU/NZ-majority teams of the event, in the order the event API lists them
+# (most cumulative checkpoints first). The event itself had 170 teams.
+# "score" is the team's checkpoint counter, as the event API reports it.
+results:
+  - name: The UNCrashables
+    score: 13461
+    members:
+      - hollist.
+      - Buszn
+      - Blackfeather.
+      - its_numpty
+      - js___
+  - name: 6 Queenslanders 1 Braincell
+    score: 13381
+    members:
+      - BTHMMIV
+      - Mr.Snowdie
+      - gohardware
+      - PRINGLES_947
+      - SIMPLYNICK
+      - Stargazer987
+  - name: Sewer Rats
+    score: 13292
+    members:
+      - Slinkiii_
+      - rat-of-the-year
+      - JMcQ.
+      - Maitoo.
+      - TONE._
+      - phettle
+  - name: Type Shi
+    score: 13291
+    members:
+      - MarsyTM
+      - XRedKirbyX
+      - YesVery17
+      - Gui.tar
+      - Feklfek_
+      - CarelessCobra
+  - name: BOOMCLUB
+    score: 12990
+    members:
+      - Dmliel
+      - ThatHoboJoe.
+      - Serphal
+      - mish.tm
+      - SaboJr..
+      - kafieni6
+  - name: TMWA 1
+    score: 12745
+    members:
+      - Itz.TOG_
+      - Bread._
+      - solique.
+      - noname8886
+      - fitty1182
+  - name: Dwifting Starz
+    score: 12643
+    members:
+      - NebulaeNyx
+      - Tsurezaza
+      - Dyno_Wai
+      - PengiTM
+      - swivii
+  - name: 6 Piece Chicken Nugget Meal
+    score: 12306
+    members:
+      - ItsNuggett
+      - FabergEggaming
+      - Kattz95
+      - Natical6970
+      - BucketTm
+  - name: TMWA 2
+    score: 12239
+    members:
+      - mystral_
+      - TMFAST.COM.AU
+      - Maxim632
+      - oieya
+      - PizzaRole-_-
+
+# These were the folder's shared settings; the competition is a file of its own now.
+comp-logo: "assets/images/trackmania-for-hours.png"
+description: "Trackmania For Hours is a community event series run by Gear Five, with 24-hour relay races and 12-hour RPG events played in teams."
+type: "team"

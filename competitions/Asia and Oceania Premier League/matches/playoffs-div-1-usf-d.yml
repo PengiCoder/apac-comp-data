@@ -1,0 +1,27 @@
+comp: Asia and Oceania Premier League Division 1 - Playoffs USF - D
+id: aopl2024-playoffs-div-1-usf-d
+date: 30/03/24 20:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Antic Esports
+    score: 4
+    maps:
+      - 10
+      - 10
+      - 12
+      - 11
+    members:
+      - Spark.__.
+      - kangpasangpipa
+      - Ainol13
+  - name: Steak and Cheese
+    score: 0
+    maps:
+      - 8
+      - 4
+      - 2
+      - 3
+    members:
+      - PlanetaryGoose
+      - Svdeismyname

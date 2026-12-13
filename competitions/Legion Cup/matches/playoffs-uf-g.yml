@@ -1,0 +1,36 @@
+comp: Legion Cup - Playoffs UF - G
+id: legioncup-playoffs-uf-g
+date: 01/08/26 18:00
+type: duel
+maps:
+  - "[LC] Cross Roads"
+  - "[LC] High Country"
+  - "[LC] Labyrinthitis"
+  - "[LC] Expedited"
+  - "[LC] Windmill Village"
+results:
+  - name: Shark783
+    score: 3
+    maps:
+      - 10
+      - 10
+      - 10
+      - 3
+      - 12
+    members:
+      - noname8886
+      - solique.
+      - oieya
+  - name: Overachievers
+    score: 2
+    maps:
+      - 13
+      - 3
+      - 8
+      - 12
+      - 3
+    members:
+      - XRedKirbyX
+      - TONE._
+      - DK37
+      - Shade.___

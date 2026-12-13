@@ -1,0 +1,27 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 5: Steak and Cheese vs DXA Singapore'
+id: aopl2024-season-div-1-playday-5
+date: 23/03/24 18:45
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Steak and Cheese
+    score: 3
+    maps:
+      - 11
+      - 11
+      - 11
+      - 12
+    members:
+      - PlanetaryGoose
+      - Svdeismyname
+  - name: DXA Singapore
+    score: 1
+    maps:
+      - 6
+      - 8
+      - 14
+      - 6
+    members:
+      - spyder-
+      - Starlight-Pat
+      - IridiuM_

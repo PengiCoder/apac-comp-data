@@ -1,0 +1,30 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 1: Restless White vs EQNX'
+id: aopl2024-season-div-1-playday-1-5
+date: 17/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Restless White
+    score: 3
+    maps:
+      - 12
+      - 5
+      - 10
+      - 8
+      - 10
+    members:
+      - CarelessCobra
+      - Kelvawesome2070
+      - HugeDanny67
+  - name: EQNX
+    score: 2
+    maps:
+      - 4
+      - 10
+      - 4
+      - 10
+      - 4
+    members:
+      - HyggeBis
+      - Etowoly
+      - Hbomb..

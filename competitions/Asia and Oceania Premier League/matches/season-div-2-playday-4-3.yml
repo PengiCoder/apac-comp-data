@@ -1,0 +1,24 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 4: Synchro vs Ben Evasion'
+id: aopl2024-season-div-2-playday-4-3
+date: 23/03/24 18:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Synchro
+    score: 3
+    maps:
+      - 12
+      - 13
+      - 10
+    members:
+      - CRAZYBUSDRIVER9
+      - SKORPID_TM
+  - name: Ben Evasion
+    score: 0
+    maps:
+      - 4
+      - 10
+      - 8
+    members:
+      - Dee.Bee
+      - JKLee02

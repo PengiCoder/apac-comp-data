@@ -1,0 +1,27 @@
+comp: Asia and Oceania Premier League Division 2 - Playoffs USF - B
+id: aopl2024-playoffs-div-2-usf-b
+date: 24/03/24 17:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Fries
+    score: 1
+    maps:
+      - 10
+      - 8
+      - 4
+      - 1
+    members:
+      - hollist.
+      - lachytm.
+  - name: DXA LeFish
+    score: 3
+    maps:
+      - 7
+      - 10
+      - 10
+      - 10
+    members:
+      - PixelsTM
+      - Kim1TM
+      - Zzhou04

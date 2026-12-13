@@ -1,0 +1,29 @@
+comp: 'Legion Cup - Swiss Stage Round 4: Wolfgang vs ALT-CAR HATERS'
+id: legioncup-swiss-stage-round-4-6
+date: 18/07/26 19:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Once a Day"
+results:
+  - name: Wolfgang
+    score: 3
+    maps:
+      - 11
+      - 8
+      - 11
+    members:
+      - Shweebag1
+      - Bread._
+      - mystral_
+      - fitty1182
+  - name: ALT-CAR HATERS
+    score: 0
+    maps:
+      - 1
+      - 1
+      - 6
+    members:
+      - junesalad
+      - Rhino_TM
+      - Ye5Daddy

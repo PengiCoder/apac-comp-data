@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 1: Trident Storm vs Restless Black'
+id: aopl2024-season-div-1-playday-1-2
+date: 17/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Trident_. Storm
+    score: 0
+    maps:
+      - 11
+      - 4
+      - 1
+    members:
+      - Noimad
+      - ComplexTM
+      - silk.TM
+  - name: Restless Black
+    score: 3
+    maps:
+      - 12
+      - 11
+      - 11
+    members:
+      - WinkyFace-
+      - Redbolt_
+      - Moonub

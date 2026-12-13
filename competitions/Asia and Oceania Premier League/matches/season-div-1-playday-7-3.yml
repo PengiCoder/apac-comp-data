@@ -1,0 +1,25 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 7: Trident Storm vs Steak and Cheese'
+id: aopl2024-season-div-1-playday-7-3
+date: 24/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Trident_. Storm
+    score: 0
+    maps:
+      - 3
+      - 3
+      - 2
+    members:
+      - Noimad
+      - ComplexTM
+      - silk.TM
+  - name: Steak and Cheese
+    score: 3
+    maps:
+      - 10
+      - 12
+      - 10
+    members:
+      - PlanetaryGoose
+      - Svdeismyname

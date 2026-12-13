@@ -1,0 +1,28 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 5: Two Red Devils vs EQNX'
+id: aopl2024-season-div-1-playday-5-3
+date: 23/03/24 18:45
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Two Red Devils
+    score: 3
+    maps:
+      - 9
+      - 10
+      - 12
+      - 11
+    members:
+      - KR_min2002
+      - ChungTM
+      - SuperalNC
+  - name: EQNX
+    score: 1
+    maps:
+      - 10
+      - 9
+      - 3
+      - 2
+    members:
+      - HyggeBis
+      - Etowoly
+      - Hbomb..

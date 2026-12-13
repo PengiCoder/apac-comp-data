@@ -1,0 +1,28 @@
+comp: 'Legion Cup - Swiss Stage Round 1: Lara Racing Club vs Alt Carstartds'
+id: legioncup-swiss-stage-round-1-7
+date: 11/07/26 18:00
+type: duel
+maps:
+  - "[LC] Tulostoma"
+  - "[LC] High Country"
+  - "[LC] Labyrinthitis"
+results:
+  - name: Lara Racing Club
+    score: 3
+    maps:
+      - 12
+      - 12
+      - 11
+    members:
+      - DocWilbert
+      - meowloa
+      - gGarfiled
+  - name: Alt Carstartds
+    score: 0
+    maps:
+      - 3
+      - 0
+      - 1
+    members:
+      - Kostodian
+      - OlDirtyDropBear

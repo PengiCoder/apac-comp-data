@@ -1,0 +1,36 @@
+comp: Legion Cup - Playoffs GF - N
+id: legioncup-playoffs-gf-n
+date: 01/08/26 20:00
+type: duel
+maps:
+  - "[LC] Cross Roads"
+  - "[LC] Labyrinthitis"
+  - "[LC] High Country"
+  - "[LC] Expedited"
+  - "[LC] Tulostoma"
+results:
+  - name: Shark783
+    score: 3
+    maps:
+      - 6
+      - 10
+      - 11
+      - 8
+      - 12
+    members:
+      - noname8886
+      - solique.
+      - oieya
+  - name: Overachievers
+    score: 2
+    maps:
+      - 10
+      - 5
+      - 1
+      - 10
+      - 3
+    members:
+      - XRedKirbyX
+      - TONE._
+      - DK37
+      - Shade.___

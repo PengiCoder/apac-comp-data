@@ -1,0 +1,32 @@
+comp: Asia and Oceania Premier League Division 1 - Playoffs UF - E
+id: aopl2024-playoffs-div-1-uf-e
+date: 31/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Trident_. Esports
+    score: 4
+    maps:
+      - 10
+      - 6
+      - 10
+      - 10
+      - 11
+      - 10
+    members:
+      - baiwack
+      - J_Swag
+      - LakantaNZ
+  - name: Antic Esports
+    score: 2
+    maps:
+      - 2
+      - 11
+      - 1
+      - 13
+      - 9
+      - 5
+    members:
+      - Spark.__.
+      - kangpasangpipa
+      - Ainol13

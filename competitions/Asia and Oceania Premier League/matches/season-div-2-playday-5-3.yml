@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 5: Ben Evasion vs Practiceless'
+id: aopl2024-season-div-2-playday-5-3
+date: 23/03/24 19:15
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Ben Evasion
+    score: 3
+    maps:
+      - 8
+      - 11
+      - 11
+      - 10
+    members:
+      - Dee.Bee
+      - JKLee02
+  - name: Practiceless
+    score: 1
+    maps:
+      - 10
+      - 7
+      - 2
+      - 2
+    members:
+      - AxeXDD
+      - Modzin.

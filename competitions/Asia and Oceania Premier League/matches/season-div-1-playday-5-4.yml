@@ -1,0 +1,28 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 5: Antic Esports vs Trident Esports'
+id: aopl2024-season-div-1-playday-5-4
+date: 23/03/24 18:45
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Antic Esports
+    score: 1
+    maps:
+      - 7
+      - 4
+      - 10
+      - 6
+    members:
+      - Spark.__.
+      - kangpasangpipa
+      - Ainol13
+  - name: Trident_. Esports
+    score: 3
+    maps:
+      - 12
+      - 10
+      - 5
+      - 10
+    members:
+      - baiwack
+      - J_Swag
+      - LakantaNZ

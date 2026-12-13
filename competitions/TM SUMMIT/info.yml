@@ -1,0 +1,9 @@
+# Shared settings for every competition file in this folder.
+# (An info.yml works like a template.yml: see docs/competition-format.md.)
+# A file that sets one of these itself keeps its own value.
+
+type: solo
+description: The APAC competition of Trackmania Summit, a worldwide online tournament organised by Paynn and Taak with Ubisoft Nadeo and VISA.
+source: "https://www.trackmania.com/competition/46823"
+comp-logo: public/logos/comp/trackmania-summit-2026-lightmode.png
+logo-source: https://liquipedia.net/commons/images/c/c3/Trackmania_Summit_2026_lightmode.png

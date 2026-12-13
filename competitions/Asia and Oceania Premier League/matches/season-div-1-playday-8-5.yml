@@ -1,0 +1,28 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 8: Two Red Devils vs Restless Black'
+id: aopl2024-season-div-1-playday-8-5
+date: 24/03/24 18:45
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Two Red Devils
+    score: 3
+    maps:
+      - 11
+      - 7
+      - 13
+      - 12
+    members:
+      - KR_min2002
+      - ChungTM
+      - SuperalNC
+  - name: Restless Black
+    score: 1
+    maps:
+      - 6
+      - 11
+      - 10
+      - 11
+    members:
+      - WinkyFace-
+      - Redbolt_
+      - Moonub

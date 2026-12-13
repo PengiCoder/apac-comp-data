@@ -1,0 +1,27 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 5: DXA LeFish vs Fries'
+id: aopl2024-season-div-2-playday-5
+date: 23/03/24 19:15
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: DXA LeFish
+    score: 1
+    maps:
+      - 9
+      - 5
+      - 10
+      - 8
+    members:
+      - PixelsTM
+      - Kim1TM
+      - Zzhou04
+  - name: Fries
+    score: 3
+    maps:
+      - 11
+      - 12
+      - 7
+      - 10
+    members:
+      - hollist.
+      - lachytm.

@@ -1,0 +1,24 @@
+comp: 'Legion Cup - Swiss Stage Round 5: Wolfgang vs Alt Carstartds'
+id: legioncup-swiss-stage-round-5-5
+date: 18/07/26 20:00
+type: duel
+results:
+  - name: Wolfgang
+    score: 3
+    maps:
+      - 12
+      - 10
+      - 10
+    members:
+      - Shweebag1
+      - Bread._
+      - mystral_
+  - name: Alt Carstartds
+    score: 0
+    maps:
+      - 2
+      - 7
+      - 5
+    members:
+      - Kostodian
+      - OlDirtyDropBear

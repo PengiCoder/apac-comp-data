@@ -1,0 +1,25 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 2: DXA LeFish vs Practiceless'
+id: aopl2024-season-div-2-playday-2
+date: 17/03/24 19:15
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: DXA LeFish
+    score: 3
+    maps:
+      - 13
+      - 10
+      - 10
+    members:
+      - PixelsTM
+      - Kim1TM
+      - Zzhou04
+  - name: Practiceless
+    score: 0
+    maps:
+      - 12
+      - 8
+      - 4
+    members:
+      - AxeXDD
+      - Modzin.

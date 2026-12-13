@@ -1,0 +1,8 @@
+# Shared settings for every competition file in this folder.
+# (An info.yml works like a template.yml: see docs/competition-format.md.)
+# A file that sets one of these itself keeps its own value.
+
+comp-logo: "public/logos/comp/aopl-2024-lightmode.png"
+description: Asia and Oceania Premier League is a Trackmania duo competition for Asian and Oceanian players.
+source: "https://ecircuitmania.com/tournaments/Aopl2024"
+liquipedia: "https://liquipedia.net/trackmania/Asia_and_Oceania_Premier_League/2024"

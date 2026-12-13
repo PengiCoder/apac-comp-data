@@ -1,0 +1,28 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 9: Antic Esports vs EQNX'
+id: aopl2024-season-div-1-playday-9-2
+date: 24/03/24 19:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Antic Esports
+    score: 3
+    maps:
+      - 8
+      - 11
+      - 10
+      - 10
+    members:
+      - Spark.__.
+      - kangpasangpipa
+      - Ainol13
+  - name: EQNX
+    score: 1
+    maps:
+      - 12
+      - 1
+      - 5
+      - 1
+    members:
+      - HyggeBis
+      - Etowoly
+      - Hbomb..

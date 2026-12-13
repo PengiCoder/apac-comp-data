@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 9: Trident Esports vs DXA Singapore'
+id: aopl2024-season-div-1-playday-9-3
+date: 24/03/24 19:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Trident_. Esports
+    score: 3
+    maps:
+      - 10
+      - 11
+      - 10
+    members:
+      - baiwack
+      - J_Swag
+      - LakantaNZ
+  - name: DXA Singapore
+    score: 0
+    maps:
+      - 1
+      - 2
+      - 2
+    members:
+      - spyder-
+      - Starlight-Pat
+      - IridiuM_

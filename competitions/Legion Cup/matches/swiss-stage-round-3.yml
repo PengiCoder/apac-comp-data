@@ -1,0 +1,30 @@
+comp: 'Legion Cup - Swiss Stage Round 3: Overachievers vs shark'
+id: legioncup-swiss-stage-round-3
+date: 18/07/26 18:00
+type: duel
+maps:
+  - "[LC] Tulostoma"
+  - "[LC] Windmill Village"
+  - "[LC] Cross Roads"
+results:
+  - name: Overachievers
+    score: 0
+    maps:
+      - 2
+      - 7
+      - 9
+    members:
+      - XRedKirbyX
+      - TONE._
+      - DK37
+      - Shade.___
+  - name: Shark783
+    score: 3
+    maps:
+      - 11
+      - 10
+      - 12
+    members:
+      - noname8886
+      - solique.
+      - oieya

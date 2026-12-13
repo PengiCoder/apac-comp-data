@@ -1,0 +1,25 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 8: Steak and Cheese vs Restless White'
+id: aopl2024-season-div-1-playday-8-3
+date: 24/03/24 18:45
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Steak and Cheese
+    score: 3
+    maps:
+      - 12
+      - 10
+      - 10
+    members:
+      - PlanetaryGoose
+      - Svdeismyname
+  - name: Restless White
+    score: 0
+    maps:
+      - 5
+      - 5
+      - 7
+    members:
+      - CarelessCobra
+      - Kelvawesome2070
+      - HugeDanny67

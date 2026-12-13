@@ -1,0 +1,28 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 4: Restless White vs DXA Singapore'
+id: aopl2024-season-div-1-playday-4-3
+date: 23/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Restless White
+    score: 3
+    maps:
+      - 12
+      - 11
+      - 5
+      - 12
+    members:
+      - CarelessCobra
+      - Kelvawesome2070
+      - HugeDanny67
+  - name: DXA Singapore
+    score: 1
+    maps:
+      - 8
+      - 10
+      - 11
+      - 3
+    members:
+      - spyder-
+      - Starlight-Pat
+      - IridiuM_

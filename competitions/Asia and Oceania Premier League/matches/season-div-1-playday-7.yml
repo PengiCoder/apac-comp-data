@@ -1,0 +1,30 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 7: Antic Esports vs Two Red Devils'
+id: aopl2024-season-div-1-playday-7
+date: 24/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Antic Esports
+    score: 3
+    maps:
+      - 7
+      - 12
+      - 11
+      - 3
+      - 12
+    members:
+      - Spark.__.
+      - kangpasangpipa
+      - Ainol13
+  - name: Two Red Devils
+    score: 2
+    maps:
+      - 10
+      - 8
+      - 3
+      - 10
+      - 3
+    members:
+      - KR_min2002
+      - ChungTM
+      - SuperalNC

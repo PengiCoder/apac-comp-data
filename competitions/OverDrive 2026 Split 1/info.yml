@@ -1,0 +1,7 @@
+# Shared settings for every competition file in this split's folders.
+# (An info.yml works like a template.yml: see docs/competition-format.md.)
+# A file that sets one of these itself keeps its own value.
+
+comp-logo: "public/assets/overdrive-logomark.png"
+description: The OverDrive League is an official event sponsored by Ubisoft Nadeo organized by OverDrive.
+type: team

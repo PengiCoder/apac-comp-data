@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 7: Trident Esports vs Restless Black'
+id: aopl2024-season-div-1-playday-7-2
+date: 24/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Trident_. Esports
+    score: 3
+    maps:
+      - 12
+      - 12
+      - 10
+    members:
+      - baiwack
+      - J_Swag
+      - LakantaNZ
+  - name: Restless Black
+    score: 0
+    maps:
+      - 4
+      - 5
+      - 1
+    members:
+      - WinkyFace-
+      - Redbolt_
+      - Moonub

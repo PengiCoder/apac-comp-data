@@ -1,0 +1,28 @@
+comp: 'Legion Cup - Swiss Stage Round 4: The Squeakers (And hardware) vs Alt Carstartds'
+id: legioncup-swiss-stage-round-4-4
+date: 18/07/26 19:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Cross Roads"
+  - "[LC] Tulostoma"
+results:
+  - name: The Squeakers (And hardware)
+    score: 3
+    maps:
+      - 13
+      - 10
+      - 11
+    members:
+      - gohardware
+      - Popsamnow
+      - jordy_0510
+  - name: Alt Carstartds
+    score: 0
+    maps:
+      - 3
+      - 9
+      - 5
+    members:
+      - Kostodian
+      - OlDirtyDropBear

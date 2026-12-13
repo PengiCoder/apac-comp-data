@@ -1,0 +1,25 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 1: Synchro vs DXA LeFish'
+id: aopl2024-season-div-2-playday-1
+date: 17/03/24 18:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Synchro
+    score: 3
+    maps:
+      - 10
+      - 12
+      - 10
+    members:
+      - CRAZYBUSDRIVER9
+      - SKORPID_TM
+  - name: DXA LeFish
+    score: 0
+    maps:
+      - 3
+      - 11
+      - 3
+    members:
+      - PixelsTM
+      - Kim1TM
+      - Zzhou04

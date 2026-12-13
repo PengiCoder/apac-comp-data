@@ -1,0 +1,29 @@
+comp: 'Legion Cup - Swiss Stage Round 5: shark vs The Squeakers (And hardware)'
+id: legioncup-swiss-stage-round-5
+date: 18/07/26 20:00
+type: duel
+maps:
+  - "[LC] Tulostoma"
+  - "[LC] Cross Roads"
+  - "[LC] Windmill Village"
+results:
+  - name: Shark783
+    score: 3
+    maps:
+      - 10
+      - 10
+      - 12
+    members:
+      - noname8886
+      - solique.
+      - oieya
+  - name: The Squeakers (And hardware)
+    score: 0
+    maps:
+      - 4
+      - 2
+      - 3
+    members:
+      - gohardware
+      - Popsamnow
+      - jordy_0510

@@ -1,0 +1,37 @@
+comp: Legion Cup - Playoffs LQF - K
+id: legioncup-playoffs-lqf-k
+date: 25/07/26 20:00
+type: duel
+maps:
+  - "[LC] Tulostoma"
+  - "[LC] Expedited"
+  - "[LC] High Country"
+  - "[LC] Windmill Village"
+  - "[LC] Once a Day"
+results:
+  - name: Serphal's Sugar Daddies
+    score: 3
+    maps:
+      - 10
+      - 10
+      - 8
+      - 2
+      - 12
+    members:
+      - Serphal
+      - its_numpty
+      - Buszn
+      - rat-of-the-year
+  - name: fcardinglesucketdie
+    score: 2
+    maps:
+      - 6
+      - 6
+      - 10
+      - 10
+      - 3
+    members:
+      - PRINGLES_947
+      - Mr.Snowdie
+      - BucketTm
+      - fcardenas

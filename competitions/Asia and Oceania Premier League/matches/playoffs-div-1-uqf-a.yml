@@ -1,0 +1,30 @@
+comp: Asia and Oceania Premier League Division 1 - Playoffs UQF - A
+id: aopl2024-playoffs-div-1-uqf-a
+date: 30/03/24 17:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Two Red Devils
+    score: 4
+    maps:
+      - 12
+      - 4
+      - 11
+      - 11
+      - 10
+    members:
+      - KR_min2002
+      - ChungTM
+      - SuperalNC
+  - name: Restless White
+    score: 1
+    maps:
+      - 2
+      - 11
+      - 3
+      - 3
+      - 5
+    members:
+      - CarelessCobra
+      - Kelvawesome2070
+      - HugeDanny67

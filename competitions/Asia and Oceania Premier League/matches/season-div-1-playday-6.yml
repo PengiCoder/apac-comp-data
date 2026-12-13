@@ -1,0 +1,28 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 6: Restless Black vs EQNX'
+id: aopl2024-season-div-1-playday-6
+date: 23/03/24 19:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Restless Black
+    score: 3
+    maps:
+      - 10
+      - 11
+      - 6
+      - 10
+    members:
+      - WinkyFace-
+      - Redbolt_
+      - Moonub
+  - name: EQNX
+    score: 1
+    maps:
+      - 5
+      - 1
+      - 11
+      - 7
+    members:
+      - HyggeBis
+      - Etowoly
+      - Hbomb..

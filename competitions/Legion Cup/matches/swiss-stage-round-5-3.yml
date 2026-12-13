@@ -1,0 +1,37 @@
+comp: 'Legion Cup - Swiss Stage Round 5: Canyon Champs vs fcardinglesucketdie'
+id: legioncup-swiss-stage-round-5-3
+date: 18/07/26 20:00
+type: duel
+maps:
+  - "[LC] High Country"
+  - "[LC] Expedited"
+  - "[LC] Tulostoma"
+  - "[LC] Labyrinthitis"
+  - "[LC] Kosciuszko"
+results:
+  - name: Canyon Champs
+    score: 2
+    maps:
+      - 10
+      - 2
+      - 6
+      - 11
+      - 1
+    members:
+      - hollist.
+      - MrMrDUCK
+      - Trunk_TM
+      - PookiSportal
+  - name: fcardinglesucketdie
+    score: 3
+    maps:
+      - 9
+      - 12
+      - 10
+      - 3
+      - 11
+    members:
+      - PRINGLES_947
+      - Mr.Snowdie
+      - BucketTm
+      - fcardenas

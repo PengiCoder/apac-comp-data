@@ -1,0 +1,28 @@
+comp: 'Legion Cup - Swiss Stage Round 1: shark vs Canyon Champs'
+id: legioncup-swiss-stage-round-1
+date: 11/07/26 18:00
+type: duel
+maps:
+  - "[LC] Tulostoma"
+  - "[LC] Once a Day"
+  - "[LC] Windmill Village"
+results:
+  - name: Shark783
+    score: 3
+    maps:
+      - 11
+      - 11
+      - 11
+    members:
+      - noname8886
+      - solique.
+      - oieya
+  - name: Canyon Champs
+    score: 0
+    maps:
+      - 1
+      - 1
+      - 4
+    members:
+      - MrMrDUCK
+      - Trunk_TM

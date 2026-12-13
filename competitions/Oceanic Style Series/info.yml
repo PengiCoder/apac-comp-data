@@ -1,0 +1,10 @@
+# Shared settings for every competition file in this folder.
+# (An info.yml works like a template.yml: see docs/competition-format.md.)
+# A file that sets one of these itself keeps its own value.
+
+comp-logo: "public/logos/comp/oceanic-style-series-allmode.png"
+logo-source: "https://liquipedia.net/commons/images/4/4e/Oceanic_Style_Series_allmode.png"
+description: The Oceanic Style Series is an ongoing competition with the aim of establishing and showcasing the most skilled OCE players at each style/surface in Trackmania 2020.
+type: solo
+source: "https://ecircuitmania.com/tournaments/Ossx1"
+liquipedia: "https://liquipedia.net/trackmania/Oceanic_Style_Series"

@@ -1,0 +1,29 @@
+comp: 'Legion Cup - Swiss Stage Round 1: Serphal''s Sugar Daddies vs Wolfgang'
+id: legioncup-swiss-stage-round-1-2
+date: 11/07/26 18:00
+type: duel
+maps:
+  - "[LC] Once a Day"
+  - "[LC] FLIPPY BIN"
+  - "[LC] High Country"
+results:
+  - name: Serphal's Sugar Daddies
+    score: 3
+    maps:
+      - 10
+      - 12
+      - 10
+    members:
+      - Serphal
+      - its_numpty
+      - Buszn
+      - rat-of-the-year
+  - name: Wolfgang
+    score: 0
+    maps:
+      - 4
+      - 4
+      - 6
+    members:
+      - Shweebag1
+      - mystral_

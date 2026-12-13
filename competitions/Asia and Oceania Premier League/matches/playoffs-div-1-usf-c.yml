@@ -1,0 +1,30 @@
+comp: Asia and Oceania Premier League Division 1 - Playoffs USF - C
+id: aopl2024-playoffs-div-1-usf-c
+date: 30/03/24 19:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Trident_. Esports
+    score: 4
+    maps:
+      - 11
+      - 7
+      - 11
+      - 10
+      - 12
+    members:
+      - baiwack
+      - J_Swag
+      - LakantaNZ
+  - name: Two Red Devils
+    score: 1
+    maps:
+      - 1
+      - 10
+      - 7
+      - 9
+      - 6
+    members:
+      - KR_min2002
+      - ChungTM
+      - SuperalNC

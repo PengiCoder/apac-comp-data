@@ -1,0 +1,28 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 2: Restless Black vs Restless White'
+id: aopl2024-season-div-1-playday-2
+date: 17/03/24 18:45
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Restless Black
+    score: 3
+    maps:
+      - 10
+      - 7
+      - 12
+      - 11
+    members:
+      - WinkyFace-
+      - Redbolt_
+      - Moonub
+  - name: Restless White
+    score: 1
+    maps:
+      - 6
+      - 10
+      - 6
+      - 7
+    members:
+      - CarelessCobra
+      - Kelvawesome2070
+      - HugeDanny67

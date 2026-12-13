@@ -1,0 +1,60 @@
+comp: "TFH 12h RPG #3"
+id: tfh-12h-rpg-3
+start-date: 04/07/26
+end-date: 05/07/26
+source: https://trackmaniaforhours.com/event/12h/rpg/3
+# The AU/NZ-majority teams of the event, in the order the event API lists them
+# (most cumulative checkpoints first). The event itself had 189 teams.
+# "score" is the team's checkpoint counter, as the event API reports it.
+results:
+  - name: TMWA Seriously Casual
+    score: 5267
+    members:
+      - boonie95_
+      - Griftzz
+      - js___
+      - noname8886
+  - name: Simply Sippers
+    score: 5112
+    members:
+      - SIMPLYNICK
+      - CrushedExpert14
+  - name: TMQLD
+    score: 4981
+    members:
+      - gohardware
+      - PRINGLES_947
+      - Gui.tar
+      - BTHMMIV
+  - name: Sewer Rats
+    score: 4937
+    members:
+      - Slinkiii_
+      - JMcQ.
+      - Shade.___
+  - name: Victorious Victorians
+    score: 4668
+    members:
+      - swivii
+      - junesalad
+      - Gryph.TM
+      - PengiTM
+  - name: TMSLOW
+    score: 4655
+    members:
+      - YesVery17
+      - awesomedino1010
+      - TMFAST.COM.AU
+      - rat-of-the-year
+  - name: Dora's explorers
+    score: 4614
+    members:
+      - CarelessCobra
+      - WinkyFace-
+      - TONE._
+      - SmithyTM
+
+# These were the folder's shared settings; the competition is a file of its own now.
+comp-logo: "assets/images/trackmania-for-hours.png"
+description: "Trackmania For Hours is a community event series run by Gear Five, with 24-hour relay races and 12-hour RPG events played in teams."
+type: "team"

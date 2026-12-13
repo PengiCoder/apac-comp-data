@@ -1,0 +1,33 @@
+comp: 'Legion Cup - Swiss Stage Round 2: fcardinglesucketdie vs shark'
+id: legioncup-swiss-stage-round-2-2
+date: 11/07/26 19:00
+type: duel
+maps:
+  - "[LC] Tulostoma"
+  - "[LC] High Country"
+  - "[LC] Expedited"
+  - "[LC] Cross Roads"
+results:
+  - name: fcardinglesucketdie
+    score: 1
+    maps:
+      - 7
+      - 2
+      - 10
+      - 7
+    members:
+      - PRINGLES_947
+      - Mr.Snowdie
+      - BucketTm
+      - fcardenas
+  - name: Shark783
+    score: 3
+    maps:
+      - 10
+      - 10
+      - 3
+      - 11
+    members:
+      - noname8886
+      - solique.
+      - oieya

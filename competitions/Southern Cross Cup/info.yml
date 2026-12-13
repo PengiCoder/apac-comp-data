@@ -1,0 +1,9 @@
+# Shared settings for every competition file in this folder.
+# (An info.yml works like a template.yml: see docs/competition-format.md.)
+# A file that sets one of these itself keeps its own value.
+
+comp-logo: "public/logos/comp/sccx1-logo.png"
+description: The Southern Cross Cup is an extended regional mixed event centred around the Australian Trackmania scene.
+type: solo
+source: "https://ecircuitmania.com/tournaments/Sccx1"
+liquipedia: "https://liquipedia.net/trackmania/Southern_Cross_Cup"

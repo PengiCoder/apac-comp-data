@@ -1,0 +1,32 @@
+comp: Asia and Oceania Premier League Division 1 - Playoffs GF - H
+id: aopl2024-playoffs-div-1-gf-h
+date: 31/03/24 20:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Trident_. Esports
+    score: 2
+    maps:
+      - 11
+      - 4
+      - 9
+      - 10
+      - 9
+      - 5
+    members:
+      - baiwack
+      - J_Swag
+      - LakantaNZ
+  - name: Two Red Devils
+    score: 4
+    maps:
+      - 1
+      - 10
+      - 10
+      - 8
+      - 10
+      - 10
+    members:
+      - KR_min2002
+      - ChungTM
+      - SuperalNC

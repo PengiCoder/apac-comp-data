@@ -1,0 +1,28 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 7: EQNX vs DXA Singapore'
+id: aopl2024-season-div-1-playday-7-4
+date: 24/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: EQNX
+    score: 1
+    maps:
+      - 4
+      - 10
+      - 8
+      - 5
+    members:
+      - HyggeBis
+      - Etowoly
+      - Hbomb..
+  - name: DXA Singapore
+    score: 3
+    maps:
+      - 11
+      - 2
+      - 10
+      - 11
+    members:
+      - spyder-
+      - Starlight-Pat
+      - IridiuM_

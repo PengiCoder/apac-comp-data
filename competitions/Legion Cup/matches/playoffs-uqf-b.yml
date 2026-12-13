@@ -1,0 +1,30 @@
+comp: Legion Cup - Playoffs UQF - B
+id: legioncup-playoffs-uqf-b
+date: 25/07/26 18:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Expedited"
+  - "[LC] FLIPPY BIN"
+results:
+  - name: Wolfgang
+    score: 0
+    maps:
+      - 4
+      - 8
+      - 2
+    members:
+      - Shweebag1
+      - Bread._
+      - mystral_
+      - fitty1182
+  - name: Goon Bag
+    score: 3
+    maps:
+      - 10
+      - 10
+      - 10
+    members:
+      - PizzaRole-_-
+      - DeadlyTM.
+      - boonie95_

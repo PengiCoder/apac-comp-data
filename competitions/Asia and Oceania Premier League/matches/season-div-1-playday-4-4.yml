@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 4: Antic Esports vs Restless Black'
+id: aopl2024-season-div-1-playday-4-4
+date: 23/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Antic Esports
+    score: 3
+    maps:
+      - 10
+      - 10
+      - 11
+    members:
+      - Spark.__.
+      - kangpasangpipa
+      - Ainol13
+  - name: Restless Black
+    score: 0
+    maps:
+      - 3
+      - 7
+      - 6
+    members:
+      - WinkyFace-
+      - Redbolt_
+      - Moonub

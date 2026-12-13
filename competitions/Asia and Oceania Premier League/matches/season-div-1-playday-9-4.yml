@@ -1,0 +1,29 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 9: Steak and Cheese vs Restless Black'
+id: aopl2024-season-div-1-playday-9-4
+date: 24/03/24 19:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Steak and Cheese
+    score: 2
+    maps:
+      - 10
+      - 7
+      - 10
+      - 1
+      - 6
+    members:
+      - PlanetaryGoose
+      - Svdeismyname
+  - name: Restless Black
+    score: 3
+    maps:
+      - 4
+      - 10
+      - 4
+      - 10
+      - 12
+    members:
+      - WinkyFace-
+      - Redbolt_
+      - Moonub

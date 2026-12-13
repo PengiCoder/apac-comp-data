@@ -1,0 +1,10 @@
+# Shared settings for every competition file in this folder.
+# (An info.yml works like a template.yml: see docs/competition-format.md.)
+# A file that sets one of these itself keeps its own value.
+
+comp-logo: "public/logos/comp/legion-cup.png"
+logo-source: "https://wiki.tmfast.au/images/5/56/Legion_cup.png"
+description: The Legion Cup is a competitive 2v2 Trackmania tournament for Australian and New Zealand players featuring Rally, Desert, and Snow cars.
+type: team
+source: "https://ecircuitmania.com/tournaments/LegionCupx1"
+liquipedia: "https://liquipedia.net/trackmania/Legion_Cup/Season_1"

@@ -1,0 +1,35 @@
+comp: 'Legion Cup - Swiss Stage Round 3: TM SEA vs Pengi and Co.'
+id: legioncup-swiss-stage-round-3-6
+date: 18/07/26 18:00
+type: duel
+maps:
+  - "[LC] Cross Roads"
+  - "[LC] Tulostoma"
+  - "[LC] Windmill Village"
+  - "[LC] Expedited"
+  - "[LC] Kosciuszko"
+results:
+  - name: TM SEA
+    score: 3
+    maps:
+      - 6
+      - 10
+      - 10
+      - 2
+      - 10
+    members:
+      - NebulaeNyx
+      - remkay_
+      - LlamaBeans_
+  - name: Pengi and Co.
+    score: 2
+    maps:
+      - 11
+      - 6
+      - 8
+      - 10
+      - 5
+    members:
+      - awesomedino1010
+      - PengiTM
+      - Zaf119

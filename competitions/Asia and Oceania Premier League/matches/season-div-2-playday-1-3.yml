@@ -1,0 +1,24 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 1: Ben Evasion vs Fries'
+id: aopl2024-season-div-2-playday-1-3
+date: 17/03/24 18:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Ben Evasion
+    score: 0
+    maps:
+      - 2
+      - 8
+      - 3
+    members:
+      - Dee.Bee
+      - JKLee02
+  - name: Fries
+    score: 3
+    maps:
+      - 11
+      - 10
+      - 12
+    members:
+      - hollist.
+      - lachytm.

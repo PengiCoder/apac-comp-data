@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 3: Synchro vs Practiceless'
+id: aopl2024-season-div-2-playday-3-3
+date: 17/03/24 20:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Synchro
+    score: 3
+    maps:
+      - 10
+      - 9
+      - 10
+      - 10
+    members:
+      - CRAZYBUSDRIVER9
+      - SKORPID_TM
+  - name: Practiceless
+    score: 1
+    maps:
+      - 1
+      - 10
+      - 4
+      - 8
+    members:
+      - AxeXDD
+      - Modzin.

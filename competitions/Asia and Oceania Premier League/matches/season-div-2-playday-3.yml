@@ -1,0 +1,28 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 3: ZacKers vs Fries'
+id: aopl2024-season-div-2-playday-3
+date: 17/03/24 20:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: ZacKers
+    score: 2
+    maps:
+      - 10
+      - 11
+      - 8
+      - 6
+      - 7
+    members:
+      - zack2301
+      - gov.l
+  - name: Fries
+    score: 3
+    maps:
+      - 7
+      - 8
+      - 11
+      - 10
+      - 11
+    members:
+      - hollist.
+      - lachytm.

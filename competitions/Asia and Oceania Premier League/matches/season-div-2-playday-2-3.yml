@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 2: Ben Evasion vs ZacKers'
+id: aopl2024-season-div-2-playday-2-3
+date: 17/03/24 19:15
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Ben Evasion
+    score: 1
+    maps:
+      - 10
+      - 6
+      - 7
+      - 5
+    members:
+      - Dee.Bee
+      - JKLee02
+  - name: ZacKers
+    score: 3
+    maps:
+      - 6
+      - 11
+      - 11
+      - 11
+    members:
+      - zack2301
+      - gov.l

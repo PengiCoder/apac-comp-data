@@ -1,0 +1,36 @@
+comp: 'Legion Cup - Swiss Stage Round 4: Serphal''s Sugar Daddies vs shark'
+id: legioncup-swiss-stage-round-4
+date: 18/07/26 19:00
+type: duel
+maps:
+  - "[LC] Labyrinthitis"
+  - "[LC] Once a Day"
+  - "[LC] High Country"
+  - "[LC] Kosciuszko"
+  - "[LC] FLIPPY BIN"
+results:
+  - name: Serphal's Sugar Daddies
+    score: 2
+    maps:
+      - 5
+      - 11
+      - 4
+      - 11
+      - 9
+    members:
+      - Serphal
+      - its_numpty
+      - Buszn
+      - rat-of-the-year
+  - name: Shark783
+    score: 3
+    maps:
+      - 10
+      - 6
+      - 10
+      - 3
+      - 10
+    members:
+      - noname8886
+      - solique.
+      - oieya

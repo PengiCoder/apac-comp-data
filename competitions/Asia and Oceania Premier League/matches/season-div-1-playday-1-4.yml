@@ -1,0 +1,27 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 1: Antic Esports vs Steak and Cheese'
+id: aopl2024-season-div-1-playday-1-4
+date: 17/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Antic Esports
+    score: 3
+    maps:
+      - 11
+      - 10
+      - 11
+      - 12
+    members:
+      - Spark.__.
+      - kangpasangpipa
+      - Ainol13
+  - name: Steak and Cheese
+    score: 1
+    maps:
+      - 3
+      - 11
+      - 9
+      - 5
+    members:
+      - PlanetaryGoose
+      - Svdeismyname

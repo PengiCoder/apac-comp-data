@@ -1,0 +1,34 @@
+comp: Legion Cup - Playoffs UQF - D
+id: legioncup-playoffs-uqf-d
+date: 25/07/26 18:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Tulostoma"
+  - "[LC] Once a Day"
+  - "[LC] Windmill Village"
+results:
+  - name: Serphal's Sugar Daddies
+    score: 3
+    maps:
+      - 11
+      - 6
+      - 11
+      - 10
+    members:
+      - Serphal
+      - its_numpty
+      - Buszn
+      - rat-of-the-year
+  - name: fcardinglesucketdie
+    score: 1
+    maps:
+      - 5
+      - 10
+      - 3
+      - 9
+    members:
+      - PRINGLES_947
+      - Mr.Snowdie
+      - BucketTm
+      - fcardenas

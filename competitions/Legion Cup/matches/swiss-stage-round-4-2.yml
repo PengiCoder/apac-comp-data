@@ -1,0 +1,30 @@
+comp: 'Legion Cup - Swiss Stage Round 4: Goon Bag vs Overachievers'
+id: legioncup-swiss-stage-round-4-2
+date: 18/07/26 19:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Tulostoma"
+  - "[LC] Cross Roads"
+results:
+  - name: Goon Bag
+    score: 0
+    maps:
+      - 7
+      - 4
+      - 2
+    members:
+      - PizzaRole-_-
+      - DeadlyTM.
+      - boonie95_
+      - Itz.TOG_
+  - name: Overachievers
+    score: 3
+    maps:
+      - 12
+      - 12
+      - 10
+    members:
+      - XRedKirbyX
+      - TONE._
+      - DK37

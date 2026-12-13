@@ -1,0 +1,30 @@
+comp: Legion Cup - LR1 - I
+id: legioncup-lr1-i
+date: 25/07/26 19:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Cross Roads"
+  - "[LC] Tulostoma"
+results:
+  - name: TM SEA
+    score: 0
+    maps:
+      - 0
+      - 5
+      - 3
+    members:
+      - NebulaeNyx
+      - remkay_
+      - LlamaBeans_
+  - name: fcardinglesucketdie
+    score: 3
+    maps:
+      - 12
+      - 12
+      - 11
+    members:
+      - PRINGLES_947
+      - Mr.Snowdie
+      - BucketTm
+      - fcardenas

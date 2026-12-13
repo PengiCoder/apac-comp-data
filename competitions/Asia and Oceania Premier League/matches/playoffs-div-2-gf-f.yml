@@ -1,0 +1,27 @@
+comp: Asia and Oceania Premier League Division 2 - Playoffs GF - F
+id: aopl2024-playoffs-div-2-gf-f
+date: 24/03/24 20:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: DXA LeFish
+    score: 3
+    maps:
+      - 10
+      - 5
+      - 10
+      - 10
+    members:
+      - PixelsTM
+      - Kim1TM
+      - Zzhou04
+  - name: ZacKers
+    score: 1
+    maps:
+      - 7
+      - 12
+      - 8
+      - 4
+    members:
+      - zack2301
+      - gov.l

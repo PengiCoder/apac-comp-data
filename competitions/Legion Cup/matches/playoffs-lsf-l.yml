@@ -1,0 +1,37 @@
+comp: Legion Cup - Playoffs LSF - L
+id: legioncup-playoffs-lsf-l
+date: 01/08/26 17:15
+type: duel
+maps:
+  - "[LC] Once a Day"
+  - "[LC] Tulostoma"
+  - "[LC] High Country"
+  - "[LC] Windmill Village"
+  - "[LC] FLIPPY BIN"
+results:
+  - name: Goon Bag
+    score: 2
+    maps:
+      - 4
+      - 8
+      - 10
+      - 10
+      - 4
+    members:
+      - PizzaRole-_-
+      - DeadlyTM.
+      - boonie95_
+      - Itz.TOG_
+  - name: Serphal's Sugar Daddies
+    score: 3
+    maps:
+      - 10
+      - 10
+      - 6
+      - 8
+      - 11
+    members:
+      - Serphal
+      - its_numpty
+      - Buszn
+      - rat-of-the-year

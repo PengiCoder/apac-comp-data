@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 6: Two Red Devils vs DXA Singapore'
+id: aopl2024-season-div-1-playday-6-2
+date: 23/03/24 19:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Two Red Devils
+    score: 3
+    maps:
+      - 10
+      - 10
+      - 11
+    members:
+      - KR_min2002
+      - ChungTM
+      - SuperalNC
+  - name: DXA Singapore
+    score: 0
+    maps:
+      - 8
+      - 7
+      - 6
+    members:
+      - spyder-
+      - Starlight-Pat
+      - IridiuM_

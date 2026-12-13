@@ -1,0 +1,29 @@
+comp: 'Legion Cup - Swiss Stage Round 4: fcardinglesucketdie vs Deep Dihs'
+id: legioncup-swiss-stage-round-4-5
+date: 18/07/26 19:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Labyrinthitis"
+  - "[LC] Cross Roads"
+results:
+  - name: fcardinglesucketdie
+    score: 3
+    maps:
+      - 11
+      - 10
+      - 11
+    members:
+      - PRINGLES_947
+      - Mr.Snowdie
+      - BucketTm
+      - fcardenas
+  - name: Deep Dihs
+    score: 0
+    maps:
+      - 1
+      - 8
+      - 2
+    members:
+      - Drafti
+      - YesVery17

@@ -1,0 +1,29 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 3: DXA LeFish vs Ben Evasion'
+id: aopl2024-season-div-2-playday-3-2
+date: 17/03/24 20:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: DXA LeFish
+    score: 3
+    maps:
+      - 10
+      - 7
+      - 10
+      - 6
+      - 12
+    members:
+      - PixelsTM
+      - Kim1TM
+      - Zzhou04
+  - name: Ben Evasion
+    score: 2
+    maps:
+      - 5
+      - 12
+      - 7
+      - 12
+      - 4
+    members:
+      - Dee.Bee
+      - JKLee02

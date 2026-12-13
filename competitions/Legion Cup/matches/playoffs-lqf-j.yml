@@ -1,0 +1,32 @@
+comp: Legion Cup - Playoffs LQF - J
+id: legioncup-playoffs-lqf-j
+date: 25/07/26 20:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Tulostoma"
+  - "[LC] Once a Day"
+  - "[LC] High Country"
+results:
+  - name: Goon Bag
+    score: 3
+    maps:
+      - 10
+      - 12
+      - 3
+      - 11
+    members:
+      - PizzaRole-_-
+      - DeadlyTM.
+      - boonie95_
+  - name: Canyon Champs
+    score: 1
+    maps:
+      - 2
+      - 3
+      - 10
+      - 5
+    members:
+      - hollist.
+      - MrMrDUCK
+      - Trunk_TM

@@ -1,0 +1,33 @@
+comp: Asia and Oceania Premier League Division 1 - Playoffs UQF - B
+id: aopl2024-playoffs-div-1-uqf-b
+date: 30/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Restless Black
+    score: 3
+    maps:
+      - 10
+      - 3
+      - 7
+      - 7
+      - 10
+      - 11
+      - 9
+    members:
+      - WinkyFace-
+      - Redbolt_
+      - Moonub
+  - name: Steak and Cheese
+    score: 4
+    maps:
+      - 8
+      - 12
+      - 10
+      - 10
+      - 3
+      - 8
+      - 10
+    members:
+      - PlanetaryGoose
+      - Svdeismyname

@@ -1,0 +1,9 @@
+# Shared settings for every competition file in this folder.
+# (An info.yml works like a template.yml: see docs/competition-format.md.)
+# A file that sets one of these itself keeps its own value.
+
+comp-logo: "public/logos/comp/esports-world-cup-2024-lightmode.png"
+logo-source: "https://liquipedia.net/commons/images/8/82/Esports_World_Cup_2024_lightmode.png"
+description: Qualifiers for Asia and Oceania into EWC.
+type: solo
+liquipedia: "https://liquipedia.net/trackmania/Esports_World_Cup/2026/Online_Qualifiers/Asia_Oceania"

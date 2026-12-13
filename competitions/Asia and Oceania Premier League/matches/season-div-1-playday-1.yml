@@ -1,0 +1,28 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 1: Baked not Fried vs DXA Singapore'
+id: aopl2024-season-div-1-playday-1
+date: 17/03/24 18:00
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Baked not Fried
+    score: 1
+    maps:
+      - 10
+      - 8
+      - 4
+      - 7
+    members:
+      - SaboJr..
+      - Swamihameha
+      - Dmliel
+  - name: DXA Singapore
+    score: 3
+    maps:
+      - 8
+      - 11
+      - 10
+      - 12
+    members:
+      - spyder-
+      - Starlight-Pat
+      - IridiuM_

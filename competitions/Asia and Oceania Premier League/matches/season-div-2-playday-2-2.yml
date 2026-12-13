@@ -1,0 +1,24 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 2: Synchro vs Fries'
+id: aopl2024-season-div-2-playday-2-2
+date: 17/03/24 19:15
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Synchro
+    score: 3
+    maps:
+      - 11
+      - 12
+      - 10
+    members:
+      - CRAZYBUSDRIVER9
+      - SKORPID_TM
+  - name: Fries
+    score: 0
+    maps:
+      - 4
+      - 6
+      - 6
+    members:
+      - hollist.
+      - lachytm.

@@ -1,0 +1,9 @@
+# Shared settings for every competition file in this folder.
+# (An info.yml works like a template.yml: see docs/competition-format.md.)
+# A file that sets one of these itself keeps its own value.
+
+comp-logo: "public/logos/comp/slcx1-logo.png"
+description: The Starlight Charity Cup 2026 is a charity tournament raising funds for the Starlight Children's Foundation's GameChangers 2026 campaign, run every Saturday with a solo seeding map, three weeks of Cup mode and playoffs.
+type: solo
+source: "https://ecircuitmania.com/tournaments/Slcx1"
+liquipedia: "https://liquipedia.net/trackmania/Starlight_charity_cup"

@@ -1,0 +1,30 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 3: Restless Black vs DXA Singapore'
+id: aopl2024-season-div-1-playday-3-3
+date: 17/03/24 19:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Restless Black
+    score: 3
+    maps:
+      - 11
+      - 8
+      - 7
+      - 10
+      - 11
+    members:
+      - WinkyFace-
+      - Redbolt_
+      - Moonub
+  - name: DXA Singapore
+    score: 2
+    maps:
+      - 3
+      - 10
+      - 10
+      - 6
+      - 7
+    members:
+      - spyder-
+      - Starlight-Pat
+      - IridiuM_

@@ -1,0 +1,29 @@
+comp: 'Legion Cup - Swiss Stage Round 1: fcardinglesucketdie vs Lagooners'
+id: legioncup-swiss-stage-round-1-5
+date: 11/07/26 18:00
+type: duel
+maps:
+  - "[LC] Kosciuszko"
+  - "[LC] Tulostoma"
+  - "[LC] Cross Roads"
+results:
+  - name: fcardinglesucketdie
+    score: 3
+    maps:
+      - 12
+      - 10
+      - 10
+    members:
+      - PRINGLES_947
+      - Mr.Snowdie
+      - fcardenas
+  - name: Lagooners
+    score: 0
+    maps:
+      - 2
+      - 1
+      - 1
+    members:
+      - Luminance69
+      - Draze222
+      - Senyksia

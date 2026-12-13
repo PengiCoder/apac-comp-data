@@ -1,0 +1,24 @@
+comp: 'Asia and Oceania Premier League Division 2 - Season Playday 4: Fries vs Practiceless'
+id: aopl2024-season-div-2-playday-4-2
+date: 23/03/24 18:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Fries
+    score: 3
+    maps:
+      - 11
+      - 10
+      - 10
+    members:
+      - hollist.
+      - lachytm.
+  - name: Practiceless
+    score: 0
+    maps:
+      - 1
+      - 6
+      - 8
+    members:
+      - AxeXDD
+      - Modzin.

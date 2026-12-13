@@ -1,0 +1,28 @@
+comp: Asia and Oceania Premier League Division 2 - Playoffs USF - A
+id: aopl2024-playoffs-div-2-usf-a
+date: 24/03/24 17:30
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Synchro
+    score: 3
+    maps:
+      - 7
+      - 10
+      - 10
+      - 3
+      - 11
+    members:
+      - CRAZYBUSDRIVER9
+      - SKORPID_TM
+  - name: ZacKers
+    score: 2
+    maps:
+      - 10
+      - 9
+      - 5
+      - 11
+      - 6
+    members:
+      - zack2301
+      - gov.l

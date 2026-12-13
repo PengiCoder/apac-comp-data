@@ -1,0 +1,26 @@
+comp: 'Asia and Oceania Premier League Division 1 - Season Playday 8: Antic Esports vs DXA Singapore'
+id: aopl2024-season-div-1-playday-8
+date: 24/03/24 18:45
+comp-logo: public/logos/comp/aopl-logo.png
+type: duel
+results:
+  - name: Antic Esports
+    score: 3
+    maps:
+      - 11
+      - 10
+      - 10
+    members:
+      - Spark.__.
+      - kangpasangpipa
+      - Ainol13
+  - name: DXA Singapore
+    score: 0
+    maps:
+      - 6
+      - 4
+      - 2
+    members:
+      - spyder-
+      - Starlight-Pat
+      - IridiuM_

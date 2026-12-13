@@ -1,0 +1,28 @@
+comp: 'Legion Cup - Swiss Stage Round 1: Goon Bag vs Pengi and Co.'
+id: legioncup-swiss-stage-round-1-4
+date: 11/07/26 18:00
+type: duel
+maps:
+  - "[LC] Tulostoma"
+  - "[LC] Cross Roads"
+  - "[LC] Kosciuszko"
+results:
+  - name: Goon Bag
+    score: 3
+    maps:
+      - 11
+      - 12
+      - 10
+    members:
+      - DeadlyTM.
+      - boonie95_
+      - Itz.TOG_
+  - name: Pengi and Co.
+    score: 0
+    maps:
+      - 6
+      - 5
+      - 2
+    members:
+      - PengiTM
+      - Zaf119
